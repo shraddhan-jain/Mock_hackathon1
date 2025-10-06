@@ -1,0 +1,14 @@
+﻿{
+    "status":  "healthy",
+    "timestamp":  "2025-10-06T16:44:41.483Z",
+    "apis":  {
+                 "newsApi":  true,
+                 "factCheck":  true,
+                 "reddit":  true
+             },
+    "cache":  {
+                  "size":  1,
+                  "ttlSeconds":  3600
+              },
+    "semanticModel":  false
+}
